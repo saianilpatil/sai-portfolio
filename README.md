@@ -24,7 +24,7 @@ On a phone-sized screen, use **Menu** to show or hide the navigation. **Dark mod
 
 ## Before sharing as a personal portfolio
 
-The ZIP provided a cat illustration but no personal photo, so it remains a clearly labeled placeholder in both versions. Replace `vanilla/assets/cat.png` and `react/src/assets/cat.png` with your photo or project images if you want to personalize it further, and update the image descriptions.
+Both versions use Sai's photo from their respective assets folders. The same photo is used on the project card; replacing the project card image with a screenshot of the site would show the project more clearly.
 
 Only this portfolio is shown as a project because the ZIP did not contain the other projects or verified URLs. The email link uses `saiapatil9@gmail.com` from the earlier conversation. A `mailto:` link requires a configured mail app or browser handler; visitors can copy the visible address instead.
 

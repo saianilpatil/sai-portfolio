@@ -1,0 +1,127 @@
+=====================================================================
+  ASSIGNMENT 2: PORTFOLIO WEBSITE WITH JAVASCRIPT AND REACT
+=====================================================================
+
+In Assignment 1, you built a portfolio website using HTML and CSS.
+In this assignment, you will add JavaScript to that website, then
+rebuild the same portfolio using React.
+
+When you are done, this folder should contain two separate projects:
+
+  ASSIGNMENT-2/
+    vanilla/     Your portfolio made with HTML, CSS, and JavaScript
+    react/       The same portfolio rebuilt with React
+    instructions.txt
+
+RULES
+  1. Type and understand the code yourself. Do not copy and paste a
+     complete solution.
+  2. Save your work often and check it in the browser.
+  3. Keep the vanilla and React versions in their own folders.
+
+
+---------------------------------------------------------------------
+  PART 1: VANILLA HTML, CSS, AND JAVASCRIPT
+---------------------------------------------------------------------
+
+STEP 1: Create the vanilla folder
+---------------------------------
+Inside ASSIGNMENT-2, create a folder named vanilla. Add the HTML and
+CSS files for the portfolio website you made in Assignment 1. Copy
+(or recreate) your own work, including any images or other assets it
+needs.
+
+Your folder may look like this:
+
+  vanilla/
+    index.html
+    style.css
+    script.js
+    assets/
+
+You may use different file names, but keep your files organized and
+make sure their links and paths are correct.
+
+STEP 2: Add JavaScript
+----------------------
+Create a JavaScript file and connect it to your HTML page. Add useful
+interactive behavior to your portfolio. For example, you could add a
+working mobile navigation menu, a theme toggle, or a contact form
+check. Choose at least one interaction and make sure it works.
+
+Check that your HTML, CSS, and JavaScript work together in the
+browser. You can use VS Code with Live Server, as in Assignment 1.
+
+
+---------------------------------------------------------------------
+  PART 2: REBUILD THE PORTFOLIO WITH REACT
+---------------------------------------------------------------------
+
+STEP 3: Create the React project
+--------------------------------
+Open a terminal in ASSIGNMENT-2. Run this command to create a Vite
+project named react with the React template:
+
+  npm create vite@latest react -- --template react
+
+When prompted, confirm the project setup. Then move into the project
+folder and install its packages:
+
+  cd react
+  npm install
+
+If you are asked to choose a framework or variant during setup,
+choose React and JavaScript.
+
+STEP 4: Start the development server
+-------------------------------------
+From inside the react folder, run:
+
+  npm run dev
+
+Vite will print a local URL in the terminal. Open that URL in your
+browser. Leave the development server running while you work. Changes
+saved in the project should appear in the browser.
+
+STEP 5: Rebuild your portfolio
+------------------------------
+Replace the starter page with your portfolio. Recreate the content,
+layout, colors, images, and responsive styling from your vanilla
+version. Build the page from React components, and move the JavaScript
+interaction you added into the React version using React patterns.
+
+Keep the React project files inside the react folder. Do not put your
+vanilla files inside the React project.
+
+
+---------------------------------------------------------------------
+  CHECK YOUR WORK
+---------------------------------------------------------------------
+
+[ ] ASSIGNMENT-2 contains a vanilla folder and a react folder.
+[ ] The vanilla version has your portfolio and at least one working
+    JavaScript interaction.
+[ ] The React version recreates the same portfolio and interaction.
+[ ] The React project starts with npm run dev.
+[ ] Images and links work in both versions.
+[ ] The layout remains usable on a phone-sized screen.
+[ ] Both versions are saved in their correct folders.
+
+
+---------------------------------------------------------------------
+  TROUBLESHOOTING
+---------------------------------------------------------------------
+
+[ ] Check that the terminal is in the correct folder before running a
+    command.
+[ ] If npm is not recognized, install Node.js and reopen the terminal.
+[ ] If the React project does not start, check that npm install has
+    completed and that you are inside the react folder.
+[ ] Check file names, capitalization, import paths, and asset paths.
+[ ] Check the browser console and terminal for error messages.
+[ ] Still stuck? Ask a mentor.
+
+BONUS MARKS
+-----------
+Bonus marks for identifying the advantages of using
+React and demonstrating those advantages in your work.

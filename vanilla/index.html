@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sai Anil Patil's portfolio: web projects, skills, and contact information.">
+  <title>Sai Anil Patil | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header class="navbar container">
+    <a class="logo" href="#top">Sai.</a>
+    <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+  </header>
+  <main>
+    <section class="intro container" aria-labelledby="intro-title">
+      <img src="assets/photo.jpg" alt="Photo of Sai" class="photo">
+      <div>
+        <p class="eyebrow">Student · Builder · Learner</p>
+        <h1 id="intro-title">Hi, I'm Sai.</h1>
+        <p>I'm a first-year Civil Engineering student at COEP Tech, interested in software development and backend engineering.</p>
+        <a class="button" href="#projects">Explore my work</a>
+      </div>
+    </section>
+    <section id="about" class="section container" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <p>I enjoy building websites, learning backend development, and solving programming problems. Outside of coding, I enjoy playing basketball.</p>
+      <h3>Things I know</h3>
+      <ul class="skills" aria-label="Skills"><li>HTML</li><li>CSS</li><li>Git</li><li>JavaScript</li></ul>
+    </section>
+    <section id="projects" class="section container" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <div class="project-list">
+        <article class="project">
+          <img src="assets/photo.jpg" alt="Photo of Sai used for this portfolio card">
+          <div class="project-body">
+            <h3>This portfolio</h3>
+            <p>A responsive personal website built in HTML, CSS, and JavaScript, then rebuilt with React.</p>
+            <a href="#top">View this page <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="contact" class="section contact container" aria-labelledby="contact-title">
+      <h2 id="contact-title">Get in touch</h2>
+      <p>Open to conversations about coding, projects, and new ideas.</p>
+      <a class="button" href="mailto:saiapatil9@gmail.com">Email me</a>
+      <p class="email-fallback">Or write to <a href="mailto:saiapatil9@gmail.com">saiapatil9@gmail.com</a></p>
+    </section>
+  </main>
+  <footer class="footer container"><p>&copy; 2026 Sai Anil Patil</p></footer>
+</body>
+</html>
